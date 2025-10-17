@@ -34,3 +34,27 @@ export function deleteItem(id: number): boolean {
   items.splice(index, 1);
   return true;
 }
+
+export function sendJson(
+  res: any,
+  status: number,
+  data: any,
+  error: any = null
+) {
+  res.writeHead(status, { "Content-Type": "application/json" });
+  res.end(
+    JSON.stringify({
+      success: error ? false : true,
+      data: error ? null : data,
+      error: error ? { message: error, status } : null,
+    })
+  );
+}
+
+export function badRequest(res: any, message: string = "Bad Request") {
+  sendJson(res, 400, null, message);
+}
+
+export function notFound(res: any, message: string = "Not Found") {
+  sendJson(res, 404, null, message);
+}

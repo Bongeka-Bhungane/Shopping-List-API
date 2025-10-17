@@ -1,5 +1,5 @@
 import http, {IncomingMessage, ServerResponse} from "http";
-import { itemsRoute } from "./routes/items";
+import { itemsRoute } from "./modules/items";
 
 const PORT = 3000;
 
