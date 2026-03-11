@@ -1,3 +1,5 @@
+<img src="https://socialify.git.ci/Bongeka-Bhungane/Shopping-List-API/image?description=1&font=Raleway&language=1&name=1&owner=1&pattern=Circuit+Board&theme=Light" alt="Shopping-List-API" width="640" height="320" />
+
 # Shopping List API
 
 A REST API built with **Node.js and TypeScript** that allows users to manage a shopping list.
